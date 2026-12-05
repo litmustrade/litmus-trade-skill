@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "litmus-trade-skill",
+  "description": "Litmus Trade skills for Claude: trade odds, YouTuber strategy verdicts, trade size",
+  "owner": { "name": "Litmus Trade", "url": "https://litmustrade.live" },
+  "plugins": [
+    {
+      "name": "litmus-trade-skill",
+      "description": "Three Claude skills: Litmus Odds (10,000 replays + real history for one trade, after costs), Litmus Check (has this trading YouTuber's strategy held up?) and Litmus Size (position size).",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://litmustrade.live"
+    }
+  ]
+}

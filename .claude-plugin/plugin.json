@@ -1,0 +1,11 @@
+{
+  "name": "litmus-trade-skill",
+  "description": "Know the odds before you trade: 10,000 replays plus every past session for your entry, stop and target (Proof, Coin flip or Hype), trading YouTuber verdicts, and a trade size calculator.",
+  "version": "1.0.0",
+  "author": { "name": "Litmus Trade", "url": "https://litmustrade.live" },
+  "homepage": "https://litmustrade.live",
+  "repository": "https://github.com/litmustrade/litmus-trade-skill",
+  "license": "MIT",
+  "keywords": ["claude-code", "claude-skills", "trading", "backtesting", "monte-carlo", "forex", "gold", "bitcoin", "day-trading", "position-size"],
+  "skills": "./"
+}
